@@ -1,0 +1,15 @@
+# Moneyagent - Robots.txt
+# Allow all crawlers full access
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://moneyagent.de/sitemap.xml
+
+# Crawl-delay (optional, nur wenn nötig)
+# Crawl-delay: 10
+
+# Disallow specific paths if needed in the future
+# Disallow: /admin/
+# Disallow: /api/
